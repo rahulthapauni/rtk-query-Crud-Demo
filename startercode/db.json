@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "value": "Buy groceries",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "value": "Walk the dog",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "value": "Finish work project",
+      "completed": true
+    },
+    {
+      "id": "5c85",
+      "value": "hello",
+      "completed": false
+    },
+    {
+      "id": "6c22",
+      "value": "sdfsdf",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
